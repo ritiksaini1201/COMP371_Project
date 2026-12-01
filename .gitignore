@@ -1,0 +1,13 @@
+# build output
+target/
+# IDE files
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+# secrets
+.env
+# other
+*.log
+__pycache__/
