@@ -7,6 +7,7 @@ This is a console program for a campus recreation center. Staff register members
 | Item | Detail |
 |------|--------|
 | Git repository | https://github.com/ritiksaini1201/COMP371_Project |
+| Demonstration video | https://youtu.be/VTgYkwsjSk4 |
 
 ## Requirements
 
